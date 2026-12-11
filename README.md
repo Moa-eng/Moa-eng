@@ -1,6 +1,6 @@
 ### Hej, jag heter Moa! 👋
 
-🎓 Jag studerar till Javautvecklare på Nackademin.
+🎓 Jag studerar till Systemutvecklare på Nackademin.
 
 🧑‍💻 Just nu lär jag mig mer om UML och designmönster.
 
